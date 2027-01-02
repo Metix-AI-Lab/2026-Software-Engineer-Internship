@@ -4,11 +4,13 @@
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/2026-Internship) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-30 to 2027-01-01 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-31 to 2027-01-02 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2027-01-01 | [City of New York](<https://careers.smartrecruiters.com/CityOfNewYork>) | [Adjudications Intern](<https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683076>) | New York City, NY, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 
